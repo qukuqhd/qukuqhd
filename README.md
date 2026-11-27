@@ -31,6 +31,12 @@ then using it to study type theory and formal verification with Agda.
 | [**emacs-zhihu-reader**](https://github.com/qukuqhd/emacs-zhihu-reader) | Read Zhihu inside Emacs with nested Org buffers, comments, images, pagination and editing. |
 | [**clice.el**](https://github.com/qukuqhd/clice.el) | Eglot support for the `clice` C/C++ language server. |
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=qukuqhd&show_icons=true&theme=transparent" alt="qukuqhd's GitHub stats">
+</p>
+
 ## Currently exploring
 
 ```text
