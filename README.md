@@ -34,7 +34,8 @@ then using it to study type theory and formal verification with Agda.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=qukuqhd&show_icons=true&theme=transparent" alt="qukuqhd's GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=qukuqhd&show_icons=true&theme=transparent" alt="qukuqhd's GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qukuqhd&layout=compact&theme=transparent" alt="qukuqhd's top languages">
 </p>
 
 ## Currently exploring
